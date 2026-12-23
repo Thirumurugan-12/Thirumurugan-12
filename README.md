@@ -107,10 +107,14 @@ I also make mysteries: [Ashgrave](https://github.com/Thirumurugan-12/ashgrave-mi
 
 A small tribute to Škoda's rally cars. You sit in the co-driver's seat: read the pacenote, pick the road.
 
-<a href="rally/corner-1.md"><picture>
+<p>
+<a href="rally/corner-1.md">
+<picture>
 <source media="(max-width: 600px)" srcset="rally/img/stage-narrow.svg">
 <img src="rally/img/stage.svg" width="100%" alt="A Fabia-style rally car driving through a forest at night. Click to start the stage.">
-</picture></a>
+</picture>
+</a>
+</p>
 
 **[Start the stage](rally/corner-1.md)**
 
