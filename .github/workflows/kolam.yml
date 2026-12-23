@@ -1,0 +1,44 @@
+name: Kolam
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+# One run at a time. Each run handles every open tap, so none are lost
+# if several people tap together.
+concurrency:
+  group: kolam
+
+jobs:
+  tap:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.issue.title, 'kolam:')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Apply taps and redraw
+        run: |
+          gh issue list --state open --limit 100 --json number,title,author > "$RUNNER_TEMP/issues.json"
+          node kolam/play.mjs "$RUNNER_TEMP/issues.json" "$RUNNER_TEMP/replies.json"
+      - name: Commit
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A README.md kolam
+          git diff --cached --quiet || { git commit -m 'Redraw the kolam'; git push; }
+      - name: Reply and close
+        run: |
+          jq -c '.[]' "$RUNNER_TEMP/replies.json" | while read -r reply; do
+            number=$(jq -r .number <<< "$reply")
+            jq -r .body <<< "$reply" | gh issue comment "$number" --body-file -
+            gh issue close "$number"
+          done
