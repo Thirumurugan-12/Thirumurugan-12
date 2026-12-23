@@ -1,6 +1,6 @@
 {
  "state": [
-  1,
+  2,
   2,
   2,
   1,
@@ -10,8 +10,11 @@
   2,
   1
  ],
- "taps": 0,
- "last": null,
+ "taps": 1,
+ "last": {
+  "login": "Thirumurugan-12",
+  "letter": "A"
+ },
  "finishedCount": 0,
  "finished": []
 }

@@ -1,10 +1,10 @@
 <!-- kolam:start -->
 <picture>
-<source media="(max-width: 600px)" srcset="kolam/img/board-narrow.svg?v=0">
-<img src="kolam/img/board.svg?v=0" width="100%" alt="Thirumurugan. A kolam drawn with 7 threads around 25 dots.">
+<source media="(max-width: 600px)" srcset="kolam/img/board-narrow.svg?v=1">
+<img src="kolam/img/board.svg?v=1" width="100%" alt="Thirumurugan. A kolam drawn with 3 threads around 25 dots.">
 </picture>
 
-**This kolam is shared by everyone who visits.** Every closed loop is its own thread. The goal is to join them all into one unbroken line, and right now that takes **3 taps**.
+**This kolam is shared by everyone who visits.** Every closed loop is its own thread. The goal is to join them all into one unbroken line, and right now that takes **2 taps**. Last tap: A, by <a href="https://github.com/Thirumurugan-12">Thirumurugan-12</a>.
 
 <details>
 <summary><b>Make a tap</b></summary>
@@ -13,17 +13,17 @@
 Each picture shows what the kolam becomes if you pick it. The shaded spots are the gaps that change. Pick one, then press Create on the issue that opens.
 
 <p align="center">
-<a href="https://github.com/Thirumurugan-12/Thirumurugan-12/issues/new?title=kolam%3A%20A&body=Press%20%22Create%22%20to%20make%20this%20tap.%20The%20kolam%20redraws%20in%20about%20a%20minute."><img src="kolam/img/tap-A.svg?v=0" width="30%" alt="Tap A"></a>
-<a href="https://github.com/Thirumurugan-12/Thirumurugan-12/issues/new?title=kolam%3A%20B&body=Press%20%22Create%22%20to%20make%20this%20tap.%20The%20kolam%20redraws%20in%20about%20a%20minute."><img src="kolam/img/tap-B.svg?v=0" width="30%" alt="Tap B"></a>
-<a href="https://github.com/Thirumurugan-12/Thirumurugan-12/issues/new?title=kolam%3A%20C&body=Press%20%22Create%22%20to%20make%20this%20tap.%20The%20kolam%20redraws%20in%20about%20a%20minute."><img src="kolam/img/tap-C.svg?v=0" width="30%" alt="Tap C"></a>
+<a href="https://github.com/Thirumurugan-12/Thirumurugan-12/issues/new?title=kolam%3A%20A&body=Press%20%22Create%22%20to%20make%20this%20tap.%20The%20kolam%20redraws%20in%20about%20a%20minute."><img src="kolam/img/tap-A.svg?v=1" width="30%" alt="Tap A"></a>
+<a href="https://github.com/Thirumurugan-12/Thirumurugan-12/issues/new?title=kolam%3A%20B&body=Press%20%22Create%22%20to%20make%20this%20tap.%20The%20kolam%20redraws%20in%20about%20a%20minute."><img src="kolam/img/tap-B.svg?v=1" width="30%" alt="Tap B"></a>
+<a href="https://github.com/Thirumurugan-12/Thirumurugan-12/issues/new?title=kolam%3A%20C&body=Press%20%22Create%22%20to%20make%20this%20tap.%20The%20kolam%20redraws%20in%20about%20a%20minute."><img src="kolam/img/tap-C.svg?v=1" width="30%" alt="Tap C"></a>
 <br>
-<a href="https://github.com/Thirumurugan-12/Thirumurugan-12/issues/new?title=kolam%3A%20D&body=Press%20%22Create%22%20to%20make%20this%20tap.%20The%20kolam%20redraws%20in%20about%20a%20minute."><img src="kolam/img/tap-D.svg?v=0" width="30%" alt="Tap D"></a>
-<a href="https://github.com/Thirumurugan-12/Thirumurugan-12/issues/new?title=kolam%3A%20E&body=Press%20%22Create%22%20to%20make%20this%20tap.%20The%20kolam%20redraws%20in%20about%20a%20minute."><img src="kolam/img/tap-E.svg?v=0" width="30%" alt="Tap E"></a>
-<a href="https://github.com/Thirumurugan-12/Thirumurugan-12/issues/new?title=kolam%3A%20F&body=Press%20%22Create%22%20to%20make%20this%20tap.%20The%20kolam%20redraws%20in%20about%20a%20minute."><img src="kolam/img/tap-F.svg?v=0" width="30%" alt="Tap F"></a>
+<a href="https://github.com/Thirumurugan-12/Thirumurugan-12/issues/new?title=kolam%3A%20D&body=Press%20%22Create%22%20to%20make%20this%20tap.%20The%20kolam%20redraws%20in%20about%20a%20minute."><img src="kolam/img/tap-D.svg?v=1" width="30%" alt="Tap D"></a>
+<a href="https://github.com/Thirumurugan-12/Thirumurugan-12/issues/new?title=kolam%3A%20E&body=Press%20%22Create%22%20to%20make%20this%20tap.%20The%20kolam%20redraws%20in%20about%20a%20minute."><img src="kolam/img/tap-E.svg?v=1" width="30%" alt="Tap E"></a>
+<a href="https://github.com/Thirumurugan-12/Thirumurugan-12/issues/new?title=kolam%3A%20F&body=Press%20%22Create%22%20to%20make%20this%20tap.%20The%20kolam%20redraws%20in%20about%20a%20minute."><img src="kolam/img/tap-F.svg?v=1" width="30%" alt="Tap F"></a>
 <br>
-<a href="https://github.com/Thirumurugan-12/Thirumurugan-12/issues/new?title=kolam%3A%20G&body=Press%20%22Create%22%20to%20make%20this%20tap.%20The%20kolam%20redraws%20in%20about%20a%20minute."><img src="kolam/img/tap-G.svg?v=0" width="30%" alt="Tap G"></a>
-<a href="https://github.com/Thirumurugan-12/Thirumurugan-12/issues/new?title=kolam%3A%20H&body=Press%20%22Create%22%20to%20make%20this%20tap.%20The%20kolam%20redraws%20in%20about%20a%20minute."><img src="kolam/img/tap-H.svg?v=0" width="30%" alt="Tap H"></a>
-<a href="https://github.com/Thirumurugan-12/Thirumurugan-12/issues/new?title=kolam%3A%20I&body=Press%20%22Create%22%20to%20make%20this%20tap.%20The%20kolam%20redraws%20in%20about%20a%20minute."><img src="kolam/img/tap-I.svg?v=0" width="30%" alt="Tap I"></a>
+<a href="https://github.com/Thirumurugan-12/Thirumurugan-12/issues/new?title=kolam%3A%20G&body=Press%20%22Create%22%20to%20make%20this%20tap.%20The%20kolam%20redraws%20in%20about%20a%20minute."><img src="kolam/img/tap-G.svg?v=1" width="30%" alt="Tap G"></a>
+<a href="https://github.com/Thirumurugan-12/Thirumurugan-12/issues/new?title=kolam%3A%20H&body=Press%20%22Create%22%20to%20make%20this%20tap.%20The%20kolam%20redraws%20in%20about%20a%20minute."><img src="kolam/img/tap-H.svg?v=1" width="30%" alt="Tap H"></a>
+<a href="https://github.com/Thirumurugan-12/Thirumurugan-12/issues/new?title=kolam%3A%20I&body=Press%20%22Create%22%20to%20make%20this%20tap.%20The%20kolam%20redraws%20in%20about%20a%20minute."><img src="kolam/img/tap-I.svg?v=1" width="30%" alt="Tap I"></a>
 </p>
 
 </details>
