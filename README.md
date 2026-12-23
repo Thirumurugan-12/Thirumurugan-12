@@ -103,6 +103,17 @@ A clinic pharmacist speaks a stock request in Tamil. It catches unit mix-ups, re
 
 I also make mysteries: [Ashgrave](https://github.com/Thirumurugan-12/ashgrave-midnight-inquest), a murder case your team solves in chat with eight AI agents, and [EscapeProof](https://github.com/Thirumurugan-12/EscapeProof), escape rooms that get tested for a way out.
 
+## Night stage
+
+A small tribute to Škoda's rally cars. You sit in the co-driver's seat: read the pacenote, pick the road.
+
+<a href="rally/corner-1.md"><picture>
+<source media="(max-width: 600px)" srcset="rally/img/stage-narrow.svg">
+<img src="rally/img/stage.svg" width="100%" alt="A Fabia-style rally car driving through a forest at night. Click to start the stage.">
+</picture></a>
+
+**[Start the stage](rally/corner-1.md)**
+
 ## Say hello
 
 [LinkedIn](https://www.linkedin.com/in/thirumurugan-arivazhagan-446aa8193/) · [Instagram](https://www.instagram.com/this.bluesense/) · [Notion](https://thirumurugan.notion.site/thirumurugan/Thirumurugan-A-7c727498b1cb4c6a870825e96025e30d)
